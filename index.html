@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Foodies — Hero Section</title>
+
+    <!-- Inter font -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-4T8sQ2H1Z7F4U1A5Q2sN7kXKf0sVnPevT5DCb3o0L8zGkKXjTCm4H1k2K7sB8mUfRjYgh+V/YZaJwF6d2WzYkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">Foodies</div>
+
+        <!-- CSS-only hamburger -->
+        <input id="nav-toggle" type="checkbox" class="nav-toggle" />
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a class="active" href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Service Us</a></li>
+            <li><a href="#">Our Company</a></li>
+            <li><a href="#">Pages</a></li>
+          </ul>
+        </nav>
+
+        <label for="nav-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-left">
+            <h1 class="hero-title">We're Serious<br />For Food.</h1>
+            <p class="hero-desc">
+              We strive to provide a space where guests can connect with
+              themselves and explore their full potential, offering a safe
+              place.
+            </p>
+
+            <a href="#" class="btn-cta">
+              <span>Get Started</span>
+              <link
+                rel="stylesheet"
+                href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+              />
+              <i class="fa fa-arrow-right" aria-hidden="true"></i>
+            </a>
+
+            <!-- logos row -->
+            <div class="logos">
+              <img src="brand logo.png" alt="logo 1" />
+              
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-image-wrap">
+              <img
+                src="food1.jpg"
+                alt="hero image"
+                class="hero-image"
+                style="width: 468px; height: 634px"
+              />
+
+              <!-- ratings bubble (left) -->
+              <div class="badge rating">
+                <span class="rating-text">5.0 Ratings</span>
+                <span class="stars" aria-hidden="true">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </span>
+              </div>
+
+              <!-- quality bubble (right) -->
+              <div class="badge quality">
+                <img src="man.png" alt="" class="avatar" />
+                <span>Good Quality Product</span>
+              </div>
+
+              <!-- dotted overlay (decorative) -->
+              <svg class="dots" viewBox="0 0 120 120" aria-hidden="true">
+                <g fill="#E6F2EA">
+                  <!-- small grid of dots -->
+                  <circle cx="10" cy="10" r="2"></circle>
+                  <circle cx="30" cy="10" r="2"></circle>
+                  <circle cx="50" cy="10" r="2"></circle>
+                  <circle cx="70" cy="10" r="2"></circle>
+                  <circle cx="90" cy="10" r="2"></circle>
+
+                  <circle cx="10" cy="30" r="2"></circle>
+                  <circle cx="30" cy="30" r="2"></circle>
+                  <circle cx="50" cy="30" r="2"></circle>
+                  <circle cx="70" cy="30" r="2"></circle>
+                  <circle cx="90" cy="30" r="2"></circle>
+
+                  <circle cx="10" cy="50" r="2"></circle>
+                  <circle cx="30" cy="50" r="2"></circle>
+                  <circle cx="50" cy="50" r="2"></circle>
+                  <circle cx="70" cy="50" r="2"></circle>
+                  <circle cx="90" cy="50" r="2"></circle>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ====== FEATURES + BENEFIT SECTION ====== -->
+
+      <section class="features">
+        <div class="feature-box">
+          <i class="fa-solid fa-truck-fast fa-2x"></i>
+          <h4>Free Shipping</h4>
+          <p>Orders over $140</p>
+        </div>
+
+        <div class="feature-box">
+          <i class="fa-solid fa-credit-card fa-2x"></i>
+          <h4>Quick Payment</h4>
+          <p>100% secure payment</p>
+        </div>
+
+        <div class="feature-box">
+          <i class="fa-solid fa-percent fa-2x"></i>
+          <h4>Special Promo</h4>
+          <p>Get special promo</p>
+        </div>
+
+        <div class="feature-box">
+          <i class="fa-solid fa-headset fa-2x"></i>
+          <h4>24/7 Support</h4>
+          <p>Ready support</p>
+        </div>
+      </section>
+
+      <hr class="section-line" />
+
+      <section class="benefit">
+        <div class="benefit-img">
+          <img
+            src="benifit.png"
+            alt="benefit image"
+            class="benefit"
+            style="width: 445px; height: 513px"
+          />
+        </div>
+
+        <div class="benefit-text">
+          <span class="small-title">Our Benefit</span>
+          <h2>The More Healthy<br />Food The Better</h2>
+
+          <ul class="benefit-list">
+            <li>
+              <i class="fa-solid fa-check"></i> Be Alive With Veggie Food.
+            </li>
+            <li><i class="fa-solid fa-check"></i> It’s The Place To Be.</li>
+            <li><i class="fa-solid fa-check"></i> Nonstop Veggie Food</li>
+            <li>
+              <i class="fa-solid fa-check"></i> The Best Slik Dish In Town
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i> Truffles, Egg & Pumpkin Spice
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ===== OUR STARS ===== -->
+      <section class="our-stars">
+        <div class="container our-stars-grid">
+          <div class="stars-left">
+            <span class="small-title">Our Stars</span>
+            <h2>Veggie Food Goes<br />On And Always On</h2>
+
+            <div class="stats-row">
+              <div class="stat">
+                <div class="stat-number">1,500</div>
+                <div class="stat-label">Sold Product</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">500</div>
+                <div class="stat-label">Positive Feedback</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">400</div>
+                <div class="stat-label">Official Store</div>
+              </div>
+            </div>
+
+            <a href="#" class="btn-cta btn-ghost">
+              <span>Get Special Promo</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="stars-right">
+            <div class="ourstars-image">
+              <img
+                src="spcial pomo.png"
+                alt="our stars image"
+                style="width: 445px; height: 513px"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== VARIETY OF FOODS ===== -->
+      <section class="variety">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="small-title">Our Features</span>
+            <h3>Variety Of Foods</h3>
+          </div>
+
+          <div class="cards-grid">
+            <article class="card">
+              <div class="card-media">
+                <img src="image1.png" alt="" />
+              </div>
+              <div class="card-body">
+                <h4>Veggies Are Forever</h4>
+                <p>We offer the following services</p>
+                <a href="#" class="btn-cta btn-sm"
+                  >Discover Now <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="image2.png" alt="" />
+              </div>
+              <div class="card-body">
+                <h4>Good For Your Skin</h4>
+                <p>We offer the following services</p>
+                <a href="#" class="btn-cta btn-sm"
+                  >Discover Now <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="image3.png" alt="" />
+              </div>
+              <div class="card-body">
+                <h4>Veggie Food Groove</h4>
+                <p>We offer the following services</p>
+                <a href="#" class="btn-cta btn-sm"
+                  >Discover Now <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="image4.png" alt="" />
+              </div>
+              <div class="card-body">
+                <h4>That Comes Close</h4>
+                <p>We offer the following services</p>
+                <a href="#" class="btn-cta btn-sm"
+                  >Discover Now <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- most popular our product -->
+      <section class="product-section">
+        <p class="subtitle">Our Product</p>
+        <h2 class="title">Most Popular Product</h2>
+
+        <div class="product-grid">
+          <div class="card">
+            <img src="banana.png" alt="Summer Veganie" />
+            <div class="info">
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <h3>Summer Veganie</h3>
+              <p class="price">
+                <span class="old">$35</span> <span class="new">$29</span>
+              </p>
+              <button>Buy Now</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="papaya.png" alt="Greenie Seafood" />
+            <div class="info">
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <h3>Greenie Seafood</h3>
+              <p class="price">
+                <span class="old">$35</span> <span class="new">$29</span>
+              </p>
+              <button>Buy Now</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="guava.png"
+              alt="Fresh Vegetable"
+              style="width: 210px; height: 220px"
+            />
+            <div class="info">
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <h3>Fresh Vegetable</h3>
+              <p class="price">
+                <span class="old">$35</span> <span class="new">$29</span>
+              </p>
+              <button>Buy Now</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="orange.png" alt="Fresh Meatyus" />
+            <div class="info">
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <h3>Fresh Meatyus</h3>
+              <p class="price">
+                <span class="old">$35</span> <span class="new">$29</span>
+              </p>
+              <button>Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="banner">
+        <div class="banner-content">
+          <h1>Veggie Foods? Ingredients You Want To Try</h1>
+          <button class="btn">Get Started</button>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-container">
+          <div class="footer-column">
+            <h3>Foodies</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor.
+            </p>
+            <div class="social">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h4>About Us</h4>
+            <ul>
+              <li><a href="#">Service Us</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Company</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">Partnership</a></li>
+              <li><a href="#">Terms of Use</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Sitemap</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Get in touch</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor.</p>
+            <form>
+              <input type="email" placeholder="Email" required />
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <p class="copyright">Copyright © 2021 Foodies.</p>
+      </footer>
+    </main>
+  </body>
+</html>
